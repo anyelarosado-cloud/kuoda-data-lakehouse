@@ -1,0 +1,70 @@
+[
+  {
+    "Name": "cliente_id",
+    "Type": "int"
+  },
+  {
+    "Name": "nombre",
+    "Type": "string"
+  },
+  {
+    "Name": "apellido",
+    "Type": "string"
+  },
+  {
+    "Name": "tipo_documento",
+    "Type": "string"
+  },
+  {
+    "Name": "numero_documento",
+    "Type": "string"
+  },
+  {
+    "Name": "email",
+    "Type": "string"
+  },
+  {
+    "Name": "telefono",
+    "Type": "string"
+  },
+  {
+    "Name": "edad",
+    "Type": "int"
+  },
+  {
+    "Name": "genero",
+    "Type": "string"
+  },
+  {
+    "Name": "pais_residencia",
+    "Type": "string"
+  },
+  {
+    "Name": "tipo_viajero",
+    "Type": "string"
+  },
+  {
+    "Name": "valor_total_compras",
+    "Type": "float"
+  },
+  {
+    "Name": "numero_viajes",
+    "Type": "int"
+  },
+  {
+    "Name": "destinos_visitados",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_ultima_compra",
+    "Type": "string"
+  },
+  {
+    "Name": "ultima_interaccion",
+    "Type": "string"
+  },
+  {
+    "Name": "sentimiento_predominante",
+    "Type": "string"
+  }
+]

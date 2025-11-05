@@ -1,0 +1,98 @@
+[
+  {
+    "Name": "proveedor_id",
+    "Type": "int"
+  },
+  {
+    "Name": "ruc",
+    "Type": "string"
+  },
+  {
+    "Name": "razon_social",
+    "Type": "string"
+  },
+  {
+    "Name": "nombre_comercial",
+    "Type": "string"
+  },
+  {
+    "Name": "categoria_servicio",
+    "Type": "string"
+  },
+  {
+    "Name": "direccion",
+    "Type": "string"
+  },
+  {
+    "Name": "ciudad",
+    "Type": "string"
+  },
+  {
+    "Name": "contacto_nombre",
+    "Type": "string"
+  },
+  {
+    "Name": "contacto_email",
+    "Type": "string"
+  },
+  {
+    "Name": "contacto_telefono",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_registro",
+    "Type": "string"
+  },
+  {
+    "Name": "estado",
+    "Type": "string"
+  },
+  {
+    "Name": "pago_id",
+    "Type": "int"
+  },
+  {
+    "Name": "factura_numero",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_emision",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_vencimiento",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_pago",
+    "Type": "string"
+  },
+  {
+    "Name": "monto_subtotal",
+    "Type": "float"
+  },
+  {
+    "Name": "monto_igv",
+    "Type": "float"
+  },
+  {
+    "Name": "monto_total",
+    "Type": "float"
+  },
+  {
+    "Name": "moneda",
+    "Type": "string"
+  },
+  {
+    "Name": "estado_pago",
+    "Type": "string"
+  },
+  {
+    "Name": "glosa_servicio",
+    "Type": "string"
+  },
+  {
+    "Name": "promedio_reseña",
+    "Type": "float"
+  }
+]

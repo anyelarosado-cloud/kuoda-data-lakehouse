@@ -1,0 +1,66 @@
+[
+  {
+    "Name": "reserva_id",
+    "Type": "int"
+  },
+  {
+    "Name": "cliente_id",
+    "Type": "int"
+  },
+  {
+    "Name": "proveedor_id",
+    "Type": "int"
+  },
+  {
+    "Name": "fecha_inicio",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_fin",
+    "Type": "string"
+  },
+  {
+    "Name": "destinos",
+    "Type": "string"
+  },
+  {
+    "Name": "tipo_viaje",
+    "Type": "string"
+  },
+  {
+    "Name": "guia_asignado",
+    "Type": "string"
+  },
+  {
+    "Name": "estado_viaje",
+    "Type": "string"
+  },
+  {
+    "Name": "costo_total",
+    "Type": "float"
+  },
+  {
+    "Name": "nombre_proveedor",
+    "Type": "string"
+  },
+  {
+    "Name": "servicio_proveedor",
+    "Type": "string"
+  },
+  {
+    "Name": "costo_servicio",
+    "Type": "float"
+  },
+  {
+    "Name": "ciudad",
+    "Type": "string"
+  },
+  {
+    "Name": "duracion_dias",
+    "Type": "int"
+  },
+  {
+    "Name": "codigo_lugar",
+    "Type": "string"
+  }
+]

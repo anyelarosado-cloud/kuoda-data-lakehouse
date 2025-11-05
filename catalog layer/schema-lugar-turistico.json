@@ -1,0 +1,94 @@
+[
+  {
+    "Name": "opinion_id",
+    "Type": "string"
+  },
+  {
+    "Name": "lugar_visitado",
+    "Type": "string"
+  },
+  {
+    "Name": "usuario",
+    "Type": "string"
+  },
+  {
+    "Name": "calificacion",
+    "Type": "double"
+  },
+  {
+    "Name": "comentario",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_opinion",
+    "Type": "string"
+  },
+  {
+    "Name": "fuente",
+    "Type": "string"
+  },
+  {
+    "Name": "extraccion_id",
+    "Type": "string"
+  },
+  {
+    "Name": "ruta_turistica",
+    "Type": "string"
+  },
+  {
+    "Name": "region",
+    "Type": "string"
+  },
+  {
+    "Name": "url",
+    "Type": "string"
+  },
+  {
+    "Name": "subsitio_nombre",
+    "Type": "string"
+  },
+  {
+    "Name": "lat",
+    "Type": "double"
+  },
+  {
+    "Name": "lng",
+    "Type": "double"
+  },
+  {
+    "Name": "descripcion",
+    "Type": "string"
+  },
+  {
+    "Name": "imagen_url",
+    "Type": "string"
+  },
+  {
+    "Name": "actividades",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_extraccion",
+    "Type": "string"
+  },
+  {
+    "Name": "calificacion_categoria",
+    "Type": "string"
+  },
+  {
+    "Name": "actividades_lista",
+    "Type": "string"
+  },
+  {
+    "Name": "longitud_descripcion",
+    "Type": "int"
+  },
+  {
+    "Name": "n_actividades",
+    "Type": "int"
+  },
+  {
+    "Name": "codigo_lugar",
+    "Type": "string"
+  }
+]

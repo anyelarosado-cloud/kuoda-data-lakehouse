@@ -1,0 +1,86 @@
+[
+  {
+    "Name": "pago_id",
+    "Type": "int"
+  },
+  {
+    "Name": "cliente_id",
+    "Type": "int"
+  },
+  {
+    "Name": "nombre_cliente",
+    "Type": "string"
+  },
+  {
+    "Name": "reserva_id",
+    "Type": "int"
+  },
+  {
+    "Name": "proveedor_id",
+    "Type": "int"
+  },
+  {
+    "Name": "monto_total",
+    "Type": "float"
+  },
+  {
+    "Name": "moneda",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_emision",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_pago",
+    "Type": "string"
+  },
+  {
+    "Name": "metodo_pago",
+    "Type": "string"
+  },
+  {
+    "Name": "estado_pago",
+    "Type": "string"
+  },
+  {
+    "Name": "canal_origen",
+    "Type": "string"
+  },
+  {
+    "Name": "fecha_reserva",
+    "Type": "string"
+  },
+  {
+    "Name": "estado_reserva",
+    "Type": "string"
+  },
+  {
+    "Name": "monto_reserva",
+    "Type": "float"
+  },
+  {
+    "Name": "monto_pagado",
+    "Type": "float"
+  },
+  {
+    "Name": "saldo_pendiente",
+    "Type": "float"
+  },
+  {
+    "Name": "documento_id",
+    "Type": "string"
+  },
+  {
+    "Name": "archivo_pdf",
+    "Type": "string"
+  },
+  {
+    "Name": "monto_facturado",
+    "Type": "float"
+  },
+  {
+    "Name": "fecha_documento",
+    "Type": "string"
+  }
+]
